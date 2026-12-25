@@ -1,0 +1,22 @@
+name: bowmark
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: search
+  tags:
+    - search
+    - web-data
+    - web-scraping
+    - remote
+about:
+  title: Bowmark
+  description: Typed, live data from websites for AI agents, such as LinkedIn, Amazon, YouTube, Reddit and Airbnb. An agent calls typed functions and gets structured results back.
+  icon: https://www.google.com/s2/favicons?domain=bowmark.ai&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://api.bowmark.ai/mcp
+oauth:
+  - provider: bowmark
+    secret: bowmark.personal_access_token
+    env: BOWMARK_PERSONAL_ACCESS_TOKEN
